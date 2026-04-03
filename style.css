@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.portfolio-section{
+    background-color: #121212;
+    color: #FFFFFF;
+}
+.portfolio-section h2{
+    text-align: center;
+    padding: 20px;
+}
+.gallery-grid{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 40px;
+}
+.gallery-item{
+    position: relative;
+    overflow: hidden;
+}
+.gallery-item img{
+    height: 250px;
+    width: 100%;
+    display: block;
+}
+.overlay{
+
+    position: absolute;
+    bottom: -100;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(220, 53, 69, 0.85);
+    transition: 0.4s ease;
+}
+.gallery-item:hover .overlay{
+    bottom: 0;
+    left: 0;
+}
+
+
+@media (min-width:768px){
+    .gallery-grid{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .gallery-item{
+        width: 30%;
+    }
+}
